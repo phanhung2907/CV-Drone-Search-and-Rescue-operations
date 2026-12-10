@@ -1,0 +1,22 @@
+# Set to an existing YOLO data.yaml with train and val splits.
+data = "../../data/datav1/data.yaml"
+model = "yolo26n.pt"
+project = "../train-model/model"
+name = "yolo26n-640"
+
+[train]
+imgsz = 640
+epochs = 100
+batch = 16
+device = 0
+workers = 4
+optimizer = "AdamW"
+lr0 = 0.001
+lrf = 0.01
+weight_decay = 0.0005
+patience = 30
+amp = true
+seed = 42
+
+# Leave augmentation keys unset to use Ultralytics defaults.
+

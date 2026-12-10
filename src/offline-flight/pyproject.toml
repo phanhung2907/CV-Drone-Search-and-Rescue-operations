@@ -1,0 +1,21 @@
+[project]
+name = "drone-offline-cpu"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "aiohttp",
+    "opencv-python",
+    "pillow",
+    "torch",
+    "torchvision",
+    "ultralytics==8.4.203",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

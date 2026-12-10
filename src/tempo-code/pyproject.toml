@@ -1,0 +1,18 @@
+[project]
+name = "indoor-drone-solution"
+version = "0.1.0"
+requires-python = ">=3.11,<3.14"
+dependencies = [
+  "aiohttp", "pillow", "opencv-python", "ultralytics>=8.4",
+  "torch", "torchvision", "paddleocr>=3.2,<4", "paddlepaddle>=3.2,<4",
+  "lap>=0.5.12",
+]
+
+[tool.uv.sources]
+torch = { index = "pytorch-cpu" }
+torchvision = { index = "pytorch-cpu" }
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true
